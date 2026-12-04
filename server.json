@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getfynch/fynch",
+  "title": "Fynch",
+  "description": "Live SEO, AEO & local visibility audits, Brand Voice & AI analytics via Fynch (free trial).",
+  "version": "1.1.0",
+  "websiteUrl": "https://app.getfynch.com/mcp",
+  "icons": [
+    {
+      "src": "https://app.getfynch.com/images/fynch-icon-square.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.getfynch.com/mcp"
+    }
+  ]
+}
